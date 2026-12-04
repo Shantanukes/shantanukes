@@ -61,11 +61,29 @@ A climate-innovation website built with a custom frontend.
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Shantanukes&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shantanukes&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most-used languages in public repositories" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Shantanukes&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=39d353&currStreakLabel=58a6ff" alt="GitHub contribution streak statistics" />
+</p>
+
+<p align="center">
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shantanukes&layout=donut&theme=github_dark&hide_border=true&langs_count=6" alt="Donut chart of languages used across public repositories" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shantanukes&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
+</p>
+
+## Contribution visuals
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution calendar" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./github-contribution-grid-snake.svg" />
+    <img alt="Animated snake traversing the GitHub contribution calendar" src="./github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ## Private product work
