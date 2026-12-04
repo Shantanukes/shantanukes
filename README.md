@@ -2,14 +2,16 @@
 
 # Shantanu Kesarwani
 
-### Software Engineer · Full-stack Products · IoT & Connected Systems
+### Full-Stack Developer
 
-I build software across web and mobile interfaces, backend services, and connected-device workflows—from product UI and APIs to telemetry and deployment.
+**Web products · APIs · Mobile applications**
 
-[![GitHub followers](https://img.shields.io/github/followers/Shantanukes?label=Follow&style=flat-square&logo=github)](https://github.com/Shantanukes)
-[![Public repositories](https://img.shields.io/badge/Public%20work-Explore-181717?style=flat-square&logo=github)](https://github.com/Shantanukes?tab=repositories)
+I build practical software from user-facing workflows through backend services and deployment.
 
-[Portfolio](https://github.com/Shantanukes?tab=repositories) · [Contact](https://github.com/Shantanukes)
+[![GitHub](https://img.shields.io/badge/GitHub-Shantanukes-181717?style=flat-square&logo=github)](https://github.com/Shantanukes)
+[![Live project](https://img.shields.io/badge/Live%20project-TaskFlow-0E8A75?style=flat-square&logo=vercel&logoColor=white)](https://ethara-assignment-eta.vercel.app)
+
+[Explore my repositories](https://github.com/Shantanukes?tab=repositories)
 
 </div>
 
@@ -17,74 +19,40 @@ I build software across web and mobile interfaces, backend services, and connect
 
 ## About
 
-My work spans full-stack web development, connected products, cloud delivery, and applied AI prototypes. I enjoy taking a product from a user-facing workflow through the APIs and data systems behind it, while keeping implementation readable and maintainable.
+I’m a software developer focused on building end-to-end product experiences: responsive interfaces, API-backed workflows, and the data systems behind them. My public work includes a deployed full-stack task-management app, an agriculture-focused TypeScript application, and frontend projects.
 
-**Areas of focus**
+## Selected work
 
-- **Full-stack engineering:** responsive web applications, REST APIs, and data-backed features
-- **IoT and connected systems:** mobile/web experiences, device workflows, and telemetry-oriented dashboards
-- **Cloud and delivery:** containerized applications, deployment automation, and CI/CD workflows
-- **Product development:** prototypes and domain-focused applications, including agriculture and climate
+### [TaskFlow — project and task management](https://github.com/Shantanukes/Ethara_assignment)
 
-## Selected projects
+A deployed Kanban-style application for organizing projects and tasks, with role-aware workflows and a React client connected to an Express API and MongoDB.
 
-| Project | What it demonstrates | Stack |
-| --- | --- | --- |
-| [TaskFlow — Ethara assignment](https://github.com/Shantanukes/Ethara_assignment) | Kanban-style project and task management with authenticated API routes and role-aware project operations. | React, Vite, Axios · Express, Node.js, MongoDB, Mongoose |
-| [Farm Guardian Voice](https://github.com/Shantanukes/farm-guardian-voice) | Agriculture-focused web application built with a typed frontend stack. | React, TypeScript, Vite |
-| [ClimaFix](https://github.com/Shantanukes/ClimaFix_) | Responsive website for a climate innovation summit, with interactive navigation and page effects. | HTML, CSS, JavaScript |
-| [MEETMUX Python](https://github.com/Shantanukes/MEETMUX_Python) | Python/Jupyter-based project and experimentation. | Python, Jupyter Notebook |
+**Stack:** React · Vite · Axios · Node.js · Express · MongoDB · Mongoose
 
-[Browse all public repositories →](https://github.com/Shantanukes?tab=repositories)
+**Links:** [Live demo](https://ethara-assignment-eta.vercel.app) · [Source and technical overview](https://github.com/Shantanukes/Ethara_assignment#readme)
 
-## Private work, summarized
+### [Farm Guardian Voice](https://github.com/Shantanukes/farm-guardian-voice)
 
-Some of my work is in private repositories and is intentionally not linked or identified here. At a high level, it includes **connected-device and telematics experiences**, mobile and web application work, API-backed systems, AI-oriented prototypes, and cloud deployment workflows. Project names, organization details, and implementation specifics are kept private.
+An agriculture-focused web app bringing together crop-disease diagnosis, voice input, and market-price views.
 
-## Technology snapshot
+**Stack:** React · TypeScript · Vite · Tailwind CSS
 
-Technologies represented across my public projects:
+### [ClimaFix](https://github.com/Shantanukes/ClimaFix_)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=fff)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=fff)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff)
-![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=fff)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=fff)
+A climate-innovation website built with a custom frontend.
 
-## Architecture spotlight: TaskFlow
+**Stack:** HTML · CSS · JavaScript
 
-The TaskFlow project separates its React client from an Express REST API. The API applies authentication middleware to protected routes and uses Mongoose to persist users, projects, and tasks in MongoDB.
+## Technologies
 
-```mermaid
-flowchart LR
-    U[User] --> UI[React + Vite client]
-    UI -->|HTTP / Axios| API[Express REST API]
-    API --> AUTH[JWT authentication middleware]
-    AUTH --> ROUTES[User, project and task routes]
-    ROUTES --> ODM[Mongoose models]
-    ODM --> DB[(MongoDB)]
-```
+- **Frontend:** React, TypeScript, JavaScript, Vite, HTML, CSS
+- **Backend & data:** Node.js, Express, REST APIs, MongoDB, Mongoose
+- **Also used:** Python, Jupyter Notebook, Kotlin, C#, Shell
 
-The repository README documents the project setup, data model, and API route overview: [Ethara_assignment README](https://github.com/Shantanukes/Ethara_assignment#readme).
+## Private product work
 
-## Engineering practices
+My private repositories extend into mobile and web applications, API-backed services, connected-product workflows, and deployment automation. Their technology metadata includes Kotlin, TypeScript/JavaScript, C#, Python, and Shell. Project names, organization details, and implementation specifics are intentionally kept private.
 
-In TaskFlow, the backend uses Helmet, a configured CORS policy, request-rate limiting, bounded JSON request bodies, JWT-based route protection, and password verification through bcrypt for hashed accounts. The code also retains demo-oriented fallback configuration and legacy plaintext-password support, so production use requires explicit secret configuration and removal of those fallbacks.
+## Connect
 
-## Current learning
-
-- Designing maintainable TypeScript applications and reliable APIs
-- Building a stronger foundation in connected-device and telemetry workflows
-- Improving cloud deployment and CI/CD practices
-- Applying AI capabilities to practical software products
-
-## Collaboration
-
-I’m interested in full-stack product engineering, developer tooling, and projects involving IoT, connected systems, or practical climate and agriculture applications.
-
-**Connect:** [GitHub](https://github.com/Shantanukes)
+[GitHub profile](https://github.com/Shantanukes) · [Browse public projects](https://github.com/Shantanukes?tab=repositories)
