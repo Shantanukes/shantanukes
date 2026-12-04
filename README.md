@@ -47,6 +47,20 @@ A climate-innovation website built with a custom frontend.
 
 **Stack:** HTML · CSS · JavaScript
 
+## Private product highlights
+
+### K-Aris · Private mobile application
+
+Kotlin-based mobile product work. Source code and product-specific details remain private.
+
+**Stack:** Kotlin
+
+### Telematics websites · Private
+
+Web interfaces and API-backed workflows for telematics products, with project names and implementation details kept private.
+
+**Stack:** JavaScript · TypeScript · HTML · CSS
+
 ## Technologies
 
 - **Frontend:** React, TypeScript, JavaScript, Vite, HTML, CSS
@@ -85,10 +99,6 @@ A climate-innovation website built with a custom frontend.
     <img alt="Animated snake traversing the GitHub contribution calendar" src="./github-contribution-grid-snake.svg" />
   </picture>
 </p>
-
-## Private product work
-
-My private repositories extend into mobile and web applications, API-backed services, connected-product workflows, and deployment automation. Their technology metadata includes Kotlin, TypeScript/JavaScript, C#, Python, and Shell. Project names, organization details, and implementation specifics are intentionally kept private.
 
 ## Connect
 
