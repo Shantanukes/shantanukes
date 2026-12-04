@@ -49,6 +49,21 @@ A climate-innovation website built with a custom frontend.
 - **Backend & data:** Node.js, Express, REST APIs, MongoDB, Mongoose
 - **Also used:** Python, Jupyter Notebook, Kotlin, C#, Shell
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,vite,js,nodejs,express,mongodb,python,kotlin,cs,bash,html,css&perline=7" alt="React, TypeScript, Vite, JavaScript, Node.js, Express, MongoDB, Python, Kotlin, C sharp, Bash, HTML and CSS" />
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Shantanukes&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shantanukes&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most-used languages in public repositories" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shantanukes&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
+</p>
+
 ## Private product work
 
 My private repositories extend into mobile and web applications, API-backed services, connected-product workflows, and deployment automation. Their technology metadata includes Kotlin, TypeScript/JavaScript, C#, Python, and Shell. Project names, organization details, and implementation specifics are intentionally kept private.
