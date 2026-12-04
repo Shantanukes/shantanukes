@@ -4,6 +4,10 @@
 
 ### Full-Stack Developer
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=620&height=40&lines=React+%2B+TypeScript+%2B+Vite;Node.js+%2B+Express+%2B+MongoDB;Building+useful+software+end+to+end" alt="Animated technology highlights" />
+</p>
+
 **Web products · APIs · Mobile applications**
 
 I build practical software from user-facing workflows through backend services and deployment.
